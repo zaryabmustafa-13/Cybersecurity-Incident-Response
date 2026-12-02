@@ -1,0 +1,111 @@
+CYBERSECURITY INCIDENT RESPONSE PLAN
+
+1. OBJECTIVE
+The objective of this incident response plan is to establish a structured procedure for handling cybersecurity incidents effectively. 
+It focuses on threat detection, mitigation, containment and recovery to minimize damage, protect information systems and ensure business continuity.
+
+2. SCOPE
+This plan applies to cybersecurity incidents involving organizational computers, information systems, networks, data and user accounts. It outlines procedures for identifying, reporting, containing, mitigating and recovering from cybersecurity incidents.
+
+3. INCIDENT RESPONSE TEAM AND RESPONSIBILITIES
+• Incident Response Lead: Coordinates incident handling, response decisions and communication.
+• IT/System Administrator: Isolates affected systems, implements technical mitigation and supports recovery.
+• Security Analyst: Detects, investigates, documents and assesses security incidents.
+• Management: Supports response decisions, resources and organizational communication.
+• Employees: Report suspicious activity promptly and follow emergency response instructions.
+
+4. THREAT DETECTION AND IDENTIFICATION
+Cybersecurity incidents may be detected through:
+• Antivirus and endpoint security alerts.
+• Suspicious emails, links or attachments.
+• Unusual login attempts or unauthorized account activity.
+• Unexpected file modifications or inaccessible files.
+• Unusual network activity.
+• Employee reports of suspicious system behavior.
+
+Detection Procedure:
+1. Receive a security alert or employee report.
+2. Record the date, time and details of the reported incident.
+3. Investigate the alert to determine whether an incident has occurred.
+4. Identify potentially affected systems, accounts and data.
+5. Preserve available evidence, including logs and screenshots.
+6. Determine the severity and initiate the response process.
+
+5. INCIDENT SEVERITY CLASSIFICATION
+
+Low: Suspicious activity without confirmed compromise. Requires investigation and monitoring.
+Medium: Suspicious activity affecting an account or device, requiring further investigation and appropriate restrictions.
+High: Confirmed security compromise or malware affecting a system. Requires immediate containment and investigation.
+Critical: A major incident affecting multiple systems, critical services or organizational operations. Requires immediate incident response team 
+activation and management notification.
+
+6. MITIGATION AND CONTAINMENT
+Containment aims to prevent an incident from spreading and limit its impact.
+Procedures:
+1. Notify the incident response team and relevant IT personnel.
+2. Isolate affected systems from the network when appropriate.
+3. Restrict compromised accounts and unauthorized access.
+4. Identify potentially affected devices, systems and data.
+5. Protect backup systems and unaffected infrastructure.
+6. Preserve logs and other evidence.
+7. Communicate incident status to relevant stakeholders.
+8. Document containment actions and results.
+9. THREAT ERADICATION
+Eradication aims to remove the threat and address the cause of the incident.
+
+7.TJREAT ERADICATION :
+Procedures:
+1. Identify the source and nature of the threat.
+2. Identify affected systems, files and accounts.
+3. Remove malicious software using approved security tools.
+4. Patch vulnerabilities and update affected software.
+5. Reset compromised credentials securely.
+6. Review access permissions and security configurations.
+7. Verify that the threat has been removed before recovery.
+
+8. RECOVERY PROCEDURES
+Recovery aims to restore affected systems, data and services safely.
+Procedures:
+1. Prioritize affected systems according to business importance.
+2. Verify that backups are clean and available.
+3. Restore data and systems from trusted backups.
+4. Rebuild compromised systems when necessary.
+5. Apply security patches and protective measures.
+6. Validate system functionality and data integrity.
+7. Monitor restored systems for suspicious activity.
+8. Confirm recovery with responsible personnel.
+9. Document recovery actions and results.
+
+09. POST-INCIDENT REVIEW
+After an incident:
+1. Document the incident, response actions and outcome.
+2. Identify the cause and weaknesses in security controls.
+3. Evaluate the effectiveness of detection, containment and recovery.
+4. Identify improvements to security procedures.
+5. Update incident response documentation.
+6. Conduct awareness training and follow-up exercises.
+
+10. EMPLOYEE EMERGENCY RESPONSE
+Employees should:
+1. Recognize and report suspicious emails, files and system activity.
+2. Stop interacting with suspicious files or messages.
+3. Disconnect an affected device from the network if safe and authorized.
+4. Avoid deleting suspicious files or evidence.
+5. Immediately notify the IT or designated security contact.
+6. Provide information about the incident and observed symptoms.
+7. Follow instructions from the incident response team.
+
+11. BACKUP AND PREVENTION MEASURES
+• Maintain regular and protected backups.
+• Test backup restoration procedures.
+• Use antivirus and endpoint security solutions.
+• Enable multi-factor authentication.
+• Apply security patches regularly.
+• Restrict unnecessary permissions and privileged accounts.
+• Provide regular cybersecurity awareness training.
+• Monitor security alerts and suspicious activities.
+
+12. CONCLUSION
+A structured incident response plan enables an organization to identify cybersecurity incidents, contain threats, minimize damage and recover operations 
+effectively. Regular monitoring, protected backups, employee awareness and documented procedures are essential for improving organizational cybersecurity 
+preparedness.

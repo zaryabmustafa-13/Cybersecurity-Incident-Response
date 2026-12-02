@@ -1,0 +1,31 @@
+CYBERSECURITY INCIDENT LOG
+Date: 02 December 2026
+Incident: Simulated Ransomware / Unauthorized File Modification
+
+1. DETECTION
+A SHA256 comparison detected that document.txt differed from its original baseline hash.
+
+2. AFFECTED FILE
+document.txt
+
+3. CONTAINMENT
+The suspicious document.txt was isolated in the Quarantine folder.
+
+4. IMPACT ASSESSMENT
+important.txt - Original content verified.
+notes.txt - Original content verified.
+
+5. RECOVERY
+A reconstructed document.txt was placed in the Recovery folder.
+The file is readable, but its SHA256 hash does not match the original baseline.
+Recovery integrity remains unverified.
+
+6. RESPONSE
+- Detected file modification using SHA256.
+- Isolated the suspicious file.
+- Preserved the original baseline hash records.
+- Attempted file recovery.
+- Identified the remaining integrity verification issue.
+
+STATUS: Detection and containment verified.
+Recovery integrity requires further investigation.
